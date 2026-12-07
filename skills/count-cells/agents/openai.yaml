@@ -1,0 +1,6 @@
+interface:
+  display_name: "세포 계수"
+  short_description: "현미경 사진을 검토해 계수표와 번호가 표시된 근거 사진을 생성합니다"
+  default_prompt: "$count-cells 첨부한 현미경 사진을 계수하고 Excel과 번호 사진을 만들어줘."
+policy:
+  allow_implicit_invocation: true

@@ -22,3 +22,4 @@ jobs:
       - run: python -m pip install -e ".[dev]" -c requirements-dev.lock
       - run: python -m pytest -q
       - run: python -m cell_counting --version
+      - run: python skills/count-cells/scripts/run.py --help

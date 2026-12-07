@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cell-counting",
+  "version": "0.1.1",
+  "description": "Count uploaded microscopy images with Codex visual review and auditable local evidence.",
+  "repository": "https://github.com/RIMWOO-0819/cell-counting",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "세포 계수",
+        "shortDescription": "사진을 올리면 계수표와 번호 사진 생성",
+        "longDescription": "현미경 사진을 받아 후보를 제안하고 Codex가 원본을 검토해 사진별 AI 계수표와 근거 사진을 만듭니다.",
+        "category": "Productivity",
+        "capabilities": ["Instructions"],
+        "defaultPrompt": "첨부한 현미경 사진의 세포를 계수하고 번호 사진과 Excel 결과를 만들어줘."
+      }
+    }
+  }
+}

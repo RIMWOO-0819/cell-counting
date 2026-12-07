@@ -1,0 +1,10 @@
+{
+  "name": "rimwoo-cell-counting",
+  "interface": {"displayName": "Cell Counting"},
+  "plugins": [{
+    "name": "cell-counting",
+    "source": {"source": "url", "url": "https://github.com/RIMWOO-0819/cell-counting.git", "ref": "main"},
+    "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+    "category": "Productivity"
+  }]
+}

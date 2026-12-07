@@ -1,0 +1,14 @@
+{
+  "name": "cell-counting",
+  "version": "0.1.1",
+  "description": "Photo-only microscopy cell counting with Codex visual review.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "세포 계수",
+    "shortDescription": "사진을 올리면 계수표와 번호 사진 생성",
+    "longDescription": "현미경 사진에서 후보 생성, AI 원본 검토, 사진별 계수표와 근거 사진 출력을 연결합니다.",
+    "category": "Productivity",
+    "capabilities": ["Instructions"],
+    "defaultPrompt": "첨부한 현미경 사진을 계수해줘."
+  }
+}
