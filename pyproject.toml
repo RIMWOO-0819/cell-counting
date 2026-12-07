@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "morphology-cell-counting"
+version = "1.0.0"
+description = "Auditable, morphology-reviewed microscopy cell counting"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=2,<3",
+  "Pillow>=11,<13",
+  "scipy>=1.14,<2",
+  "opencv-python-headless>=4.10,<6",
+  "XlsxWriter>=3.2,<4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+cell-counting = "cell_counting.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cell_counting = ["criteria.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

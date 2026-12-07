@@ -1,0 +1,15 @@
+{
+  "version": "2026-12-07",
+  "coordinate_system": "EXIF-oriented original image pixels; origin at top left",
+  "roi": "Central complete 4x4 group of small squares; middle of outer triple-line bands",
+  "include": "Recognizable independent cell body regardless of brightness, color, halo or apparent focus; soft edges allowed",
+  "buds": "Count only independently distinguishable bodies/buds; intensity peaks or vacuoles within one body do not add cells",
+  "boundary": "Include actual bodies touching or overlapping any of the four outer edges, exclude fully outside bodies; a center point alone does not establish contact",
+  "uncertain": "Diffuse spots, unresolved additional bodies, or unresolved body-edge contact are not counted",
+  "candidate_rule": "Automatic bright and dark detections are proposals only; absence of detection never excludes a cell",
+  "review_stages": ["roi", "full_roi", "unmarked", "duplicates", "boundary"],
+  "design": {"cultures_per_strain": 3, "panels_per_culture": 2},
+  "statistics": "Culture mean = mean of two panels; strain mean and sample SD use three separate culture means",
+  "dilution": "Recorded separately; raw counts are never multiplied by the dilution factor",
+  "limits": "No viability diagnosis, focus-cause diagnosis, cells/mL conversion or significance test"
+}
